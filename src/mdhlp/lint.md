@@ -43,7 +43,7 @@ For further discussion of linting tools, see `https://en.wikipedia.org/wiki/Lint
 
 The linting rules used in this command are based on the DIME Analytics [Stata Style Guide](https://worldbank.github.io/dime-data-handbook/coding.html#the-dime-analytics-stata-style-guide).  
 All style guides are inherently subjective, and differences in preferences exist.  
-An exact list of the rules used by this command can be found in [this article](https://github.com/worldbank/repkit/blob/add-linter/src/vignettes/linting-rules.md) on the `repkit` web documentation.  
+An exact list of the rules used by this command can be found in [this article](https://github.com/worldbank/repkit/blob/main/src/vignettes/linting-rules.md) on the `repkit` web documentation.  
 See the list of rules and the DIME Analytics Stata Style Guide for a discussion on the motivations for these rules.
 
 # Options
@@ -73,7 +73,7 @@ __force__ allows the output file name to be the same as the input file, overwrit
 The _correction_ mode applies fewer rules than identified in _detection_ mode.
 You may find that `lint "input_file"` flags more issues than can be automatically corrected with `lint "input_file" using "output_file"`.
 
-A recommended workflow is to first use detection to identify bad practices, then manually correct them if there are only a few. This minimizes the risk of unintended changes.If many issues are detected, use the correction mode to address as many as possible, then review and manually fix any remaining issues.
+A recommended workflow is to first use detection to identify bad practices, then manually correct them if there are only a few. This minimizes the risk of unintended changes. If many issues are detected, use the correction mode to address as many as possible, then review and manually fix any remaining issues.
 
 Avoid using the `force` option to overwrite the original input file.
 Instead, keep the original file as a backup to safeguard against unintended changes. Always verify that the corrected do-file produces the expected results before replacing the original file.
@@ -83,7 +83,7 @@ Instead, keep the original file as a backup to safeguard against unintended chan
 The following examples illustrate basic usages of lint.
 The example file `bad.do` referred to below can be downloaded [here](https://github.com/worldbank/repkit/blob/lint-helpfile-update/src/tests/lint/test-files/bad.do).
 
-Additional examples with more verbose explanation be found [here](https://github.com/worldbank/repkit/blob/add-linter/src/vignettes/lint-examples.md)
+Additional examples with more verbose explanations can be found [here](https://github.com/worldbank/repkit/blob/main/src/vignettes/lint-examples.md)
 
 ## Detecting bad coding practices
 
@@ -131,7 +131,7 @@ lint "test/"
 
 ## Correcting bad coding practices
 
-The basic usage of the correction feature requires to specify the input do-file and the output do-file that will have the corrections. If you do not include any options, the linter will ask you confirm if you want a specific bad practice to be corrected for each bad practice detected:
+The basic usage of the correction feature requires specifying the input do-file and the output do-file that will have the corrections. If you do not include any options, the linter will ask you to confirm if you want a specific bad practice to be corrected for each bad practice detected:
 
 1. Basic correction use (the linter will ask what to correct):
 

@@ -53,7 +53,7 @@ By setting the version first (using the `version` command), you ensure that Stat
 
 ## Skipping lines
 
-__repscan__ will skip lines ending with the in-line comment: _RESPCAN OK_.
+__repscan__ will skip lines ending with the in-line comment: _REPSCAN OK_.
 This can be used to avoid flagging issues the user knows will not break reproducibility.
 For example, a line with:
 
