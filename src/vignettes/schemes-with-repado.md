@@ -11,7 +11,7 @@ A simple implementation when using the recommended default `strict` mode is as f
   repado using "${myproject}/ado"
 
   local url "https://github.com/graykimbrough/uncluttered-stata-graphs/raw/master/schemes/scheme-uncluttered.scheme" 
-  copy "`url" "${myproject}/ado/scheme-uncluttered.scheme" , replace
+  copy "`url'" "${myproject}/ado/scheme-uncluttered.scheme" , replace
 
   set scheme uncluttered , perm
   graph set eps fontface "Helvetica"

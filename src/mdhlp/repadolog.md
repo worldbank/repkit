@@ -15,7 +15,7 @@ __repadolog__ [__using__] , [__**d**etail__ __**s**ave__ __**savep**ath__(_strin
 
 # Description
 
-`repadolog` is a command that list what packages and commands are installed in the current PLUS folder together with meta data on these packages and commands. The meta data comes from the _stata.trk_ which is what Stata use to keep track of which packages and which versions of these packages is installed in the current PLUS folder. This report can be used to get an inventory of installed commands.
+`repadolog` is a command that lists what packages and commands are installed in the current PLUS folder together with meta data on these packages and commands. The meta data comes from the _stata.trk_ which is what Stata uses to keep track of which packages and which versions of these packages are installed in the current PLUS folder. This report can be used to get an inventory of installed commands.
 
 Another, and perhaps more important, usage is as a reproducibility tool. This report can be shared to show exactly what commands and what version of them were installed on the computer that generated results intended to be reproducible.
 
@@ -25,7 +25,7 @@ This command can be used independently, but it also fits very well with the comm
 
 __using__ is used to use another _stata.trk_ file than the one currently active. This is an advanced use case and this is expected to be rarely used. See the command [repado](https://worldbank.github.io/repkit/reference/repado.html) for how to change which folder to use as the current PLUS folder and thereby change which is the current _stata.trk_ file used.
 
-__**d**etail__ generates a more detailed report. The default is to generate a report where each row represents a package where all commands in this package is listed in a column. When this option is used each row is a command. The same package meta data is included regardless if this option is used or not. However, command specific meta data is only included if this option is used.
+__**d**etail__ generates a more detailed report. The default is to generate a report where each row represents a package where all commands in this package are listed in a column. When this option is used each row is a command. The same package meta data is included regardless if this option is used or not. However, command specific meta data is only included if this option is used.
 
 __**s**ave__ is used to save the report generated in a CSV file to disk. Unless `savepath()` is also used, the report is saved in the same location as the _stata.trk_ file. If `savepath()` is used, then this option is redundant. The report is always overwritten if it already exists.
 

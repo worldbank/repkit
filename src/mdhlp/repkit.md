@@ -8,9 +8,9 @@ __repkit__
 
 # Description
 
-This command only returns the version number and version data to the user.
+This command only returns the version number and version date to the user.
 This command has little application for the user.
-For packages installed on SSC it is important that a there is a command
+For packages installed on SSC it is important that there is a command
 in the package that has the same name as the package.
 That is the main purpose of this command.
 

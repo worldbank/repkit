@@ -20,10 +20,10 @@ Using `repado` in the _strict_ mode, means that no other commands can be used ap
 The commands that users have installed on their computers will not be available.
 These settings are restored next time Stata is restarted.
 
-Using `repado` in the _nostrict_ mode, means that built-commands and the commands ado-folder are available to the script in addition to any command any user has installed on their computer. However, if a command is installed on a user's computer that has the same name as a command in the ado-folder, then the exact version of the command in the ado-folder will be used.
+Using `repado` in the _nostrict_ mode, means that built-in commands and the commands in the ado-folder are available to the script in addition to any command any user has installed on their computer. However, if a command is installed on a user's computer that has the same name as a command in the ado-folder, then the exact version of the command in the ado-folder will be used.
 These settings are restored next time Stata is restarted.
 
-While it might seem more convenient to use the _nostrict_ as default as it makes more command available to the user, we strongly recommend that for all projects that are expected to be reproducible, you use the _strict_ mode. This is because if you run a script without "_command ... is unrecognized_" errors in _strict_ mode, then you are guaranteed that all commands that script requires are indeed in the ado-folder. If you share the ado-folder with the rest of your code, then you know anyone reproducing your code will run your code using the exact same version of your dependencies.
+While it might seem more convenient to use the _nostrict_ as default as it makes more commands available to the user, we strongly recommend that for all projects that are expected to be reproducible, you use the _strict_ mode. This is because if you run a script without "_command ... is unrecognized_" errors in _strict_ mode, then you are guaranteed that all commands that script requires are indeed in the ado-folder. If you share the ado-folder with the rest of your code, then you know anyone reproducing your code will run your code using the exact same version of your dependencies.
 
 # Options
 
